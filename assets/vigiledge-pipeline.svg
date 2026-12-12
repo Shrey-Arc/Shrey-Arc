@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-label="VigilEdge pipeline: camera, Frigate NVR, YOLOv8, ByteTrack, Qdrant re-identification and operator dashboard, with OCR and anomaly detection branches">
+  <style>
+    .serif{font-family:Georgia,'Times New Roman','DejaVu Serif',serif}
+    .sans{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    .tt{font-size:14px;font-weight:700;fill:#ece7da}
+    .ss{font-size:10.5px;fill:#948f82}
+    .st{font-size:10px;letter-spacing:1.6px;fill:#ff5a1f}
+    @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .b{animation:pop .6s ease-out both}
+  </style>
+
+  <rect width="1000" height="350" rx="6" fill="#131211"/>
+  <rect x="0.5" y="0.5" width="999" height="349" rx="6" fill="none" stroke="#34322d"/>
+
+  <text class="serif" x="32" y="46" font-size="24" font-weight="700" fill="#ece7da">VigilEdge</text>
+  <text class="mono" x="146" y="45" font-size="11.5" letter-spacing="1.2" fill="#948f82">EDGE-AI SURVEILLANCE PIPELINE</text>
+  <rect x="898" y="37" width="8" height="8" fill="#9aa65a"><animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></rect>
+  <text class="mono" x="968" y="45" text-anchor="end" font-size="11.5" letter-spacing="1.6" fill="#9aa65a">LIVE</text>
+  <line x1="32" y1="62" x2="968" y2="62" stroke="#34322d"/>
+
+  <!-- connectors (behind boxes) -->
+  <g stroke="#5a574e" stroke-width="1.5" fill="none">
+    <path d="M20 130H950"/>
+    <path d="M405 162V240"/>
+    <path d="M565 162V240"/>
+    <path d="M405 304V330H885V194"/>
+    <path d="M565 304V330"/>
+  </g>
+
+  <!-- packets -->
+  <g fill="#ff5a1f">
+    <rect x="-3.5" y="-3.5" width="7" height="7"><animateMotion dur="5s" repeatCount="indefinite" path="M20,130 H950"/></rect>
+    <rect x="-3.5" y="-3.5" width="7" height="7"><animateMotion dur="5s" begin="1.67s" repeatCount="indefinite" path="M20,130 H950"/></rect>
+    <rect x="-3.5" y="-3.5" width="7" height="7"><animateMotion dur="5s" begin="3.33s" repeatCount="indefinite" path="M20,130 H950"/></rect>
+    <rect x="-3" y="-3" width="6" height="6"><animateMotion dur="2.4s" repeatCount="indefinite" path="M405,162 V240"/></rect>
+    <rect x="-3" y="-3" width="6" height="6"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M565,162 V240"/></rect>
+    <rect x="-3" y="-3" width="6" height="6"><animateMotion dur="4.5s" begin="1s" repeatCount="indefinite" path="M405,304 V330 H885 V194"/></rect>
+    <rect x="-3" y="-3" width="6" height="6"><animateMotion dur="3.5s" begin="2s" repeatCount="indefinite" path="M565,304 V330 H885 V194"/></rect>
+  </g>
+
+  <!-- main row -->
+  <g class="b" style="animation-delay:.1s">
+    <text class="mono st" x="20" y="92">01  SOURCE</text>
+    <rect x="20" y="98" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82"/>
+    <text class="sans tt" x="85" y="125" text-anchor="middle">PanoVu camera</text>
+    <text class="mono ss" x="85" y="144" text-anchor="middle">multi-sensor dome</text>
+  </g>
+  <g class="b" style="animation-delay:.3s">
+    <text class="mono st" x="180" y="92">02  INGEST</text>
+    <rect x="180" y="98" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82"/>
+    <text class="sans tt" x="245" y="125" text-anchor="middle">Frigate NVR</text>
+    <text class="mono ss" x="245" y="144" text-anchor="middle">RTSP, storage</text>
+  </g>
+  <g class="b" style="animation-delay:.5s">
+    <text class="mono st" x="340" y="92">03  DETECT</text>
+    <rect x="340" y="98" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82"/>
+    <text class="sans tt" x="405" y="125" text-anchor="middle">YOLOv8</text>
+    <text class="mono ss" x="405" y="144" text-anchor="middle">object detection</text>
+  </g>
+  <g class="b" style="animation-delay:.7s">
+    <text class="mono st" x="500" y="92">04  TRACK</text>
+    <rect x="500" y="98" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82"/>
+    <text class="sans tt" x="565" y="125" text-anchor="middle">ByteTrack</text>
+    <text class="mono ss" x="565" y="144" text-anchor="middle">object tracking</text>
+  </g>
+  <g class="b" style="animation-delay:.9s">
+    <text class="mono st" x="660" y="92">05  MATCH</text>
+    <rect x="660" y="98" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82"/>
+    <text class="sans tt" x="725" y="125" text-anchor="middle">Qdrant</text>
+    <text class="mono ss" x="725" y="144" text-anchor="middle">cross-camera re-ID</text>
+  </g>
+  <g class="b" style="animation-delay:1.1s">
+    <text class="mono st" x="820" y="92">06  OUTPUT</text>
+    <rect x="820" y="98" width="130" height="96" rx="3" fill="#1b1a18" stroke="#ff5a1f" stroke-width="1.8"/>
+    <text class="sans tt" x="885" y="132" text-anchor="middle">Operator</text>
+    <text class="sans tt" x="885" y="151" text-anchor="middle">dashboard</text>
+    <text class="mono ss" x="885" y="173" text-anchor="middle">live alerts</text>
+  </g>
+
+  <!-- branches -->
+  <g class="b" style="animation-delay:1.3s">
+    <rect x="340" y="240" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82" stroke-dasharray="5 3"/>
+    <text class="sans tt" x="405" y="267" text-anchor="middle">OCR</text>
+    <text class="mono ss" x="405" y="286" text-anchor="middle">ID extraction</text>
+  </g>
+  <g class="b" style="animation-delay:1.5s">
+    <rect x="500" y="240" width="130" height="64" rx="3" fill="#1b1a18" stroke="#948f82" stroke-dasharray="5 3"/>
+    <text class="sans tt" x="565" y="267" text-anchor="middle">Anomaly</text>
+    <text class="mono ss" x="565" y="286" text-anchor="middle">video anomalies</text>
+  </g>
+
+  <text class="mono" x="968" y="344" text-anchor="end" font-size="10" letter-spacing="1" fill="#6b675d">OPENCV  /  RTSP  /  VECTOR SIMILARITY SEARCH</text>
+</svg>

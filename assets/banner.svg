@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Shrey Kumar, Backend and AI Tech Lead building autonomous systems">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#ece7da" fill-opacity="0.13"/>
+    </pattern>
+  </defs>
+  <style>
+    .serif{font-family:Georgia,'Times New Roman','DejaVu Serif',serif}
+    .mono{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .a1{animation:rise .7s .1s both}
+    .a2{animation:rise .8s .25s both}
+    .a3{animation:rise .8s .5s both}
+    .a4{animation:rise .8s .75s both}
+  </style>
+
+  <rect width="1000" height="300" rx="6" fill="#131211"/>
+  <rect width="1000" height="300" rx="6" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="999" height="299" rx="6" fill="none" stroke="#34322d"/>
+
+  <!-- crop marks -->
+  <g stroke="#ece7da" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M16 34V16H34"/><path d="M966 16H984V34"/>
+    <path d="M16 266V284H34"/><path d="M984 266V284H966"/>
+  </g>
+
+  <!-- left column -->
+  <g class="a1">
+    <text class="mono" x="48" y="62" font-size="11.5" letter-spacing="2.4" fill="#ff5a1f">BACKEND / AI / AUTONOMOUS SYSTEMS</text>
+  </g>
+  <g class="a2">
+    <text class="serif" x="46" y="150" font-size="80" font-weight="700" fill="#ece7da" letter-spacing="-1.5">Shrey Kumar<tspan fill="#ff5a1f">.</tspan></text>
+  </g>
+  <g class="a3">
+    <text class="mono" x="48" y="198" font-size="19" fill="#ff5a1f">&#8594;</text>
+    <g class="mono" font-size="19" fill="#ece7da">
+      <text x="76" y="198" opacity="0">Backend &amp; AI Tech Lead
+        <animate attributeName="opacity" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/>
+      </text>
+      <text x="76" y="198" opacity="0">Autonomous systems builder
+        <animate attributeName="opacity" dur="12s" begin="3s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/>
+      </text>
+      <text x="76" y="198" opacity="0">Computer vision &amp; edge AI
+        <animate attributeName="opacity" dur="12s" begin="6s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/>
+      </text>
+      <text x="76" y="198" opacity="0">Web3 &amp; security, first
+        <animate attributeName="opacity" dur="12s" begin="9s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/>
+      </text>
+    </g>
+  </g>
+  <g class="a4">
+    <line x1="48" y1="230" x2="560" y2="230" stroke="#34322d"/>
+    <rect x="48" y="251" width="8" height="8" fill="#9aa65a">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+    </rect>
+    <text class="mono" x="66" y="259" font-size="12" letter-spacing="0.6" fill="#948f82">SRM IST  /  B.TECH CSE  /  CHENNAI  /  CGPA 9.04</text>
+  </g>
+
+  <!-- right: scanning reticle -->
+  <g transform="translate(795 150)">
+    <g fill="none" stroke="#ece7da">
+      <circle r="98" stroke-opacity="0.22"/>
+      <circle r="64" stroke-opacity="0.16"/>
+      <circle r="30" stroke-opacity="0.16"/>
+      <circle r="104" stroke-opacity="0.5" stroke-width="7" stroke-dasharray="1.5 9.1">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M-118 0H118M0 -118V118" stroke-opacity="0.16"/>
+    </g>
+    <!-- sweep -->
+    <g>
+      <path d="M0 0L98 0A98 98 0 0 0 84.9 -49Z" fill="#ff5a1f" fill-opacity="0.16"/>
+      <line x1="0" y1="0" x2="98" y2="0" stroke="#ff5a1f" stroke-width="1.5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+    </g>
+    <!-- contacts -->
+    <rect x="37" y="-35" width="6" height="6" fill="#ff5a1f"><animate attributeName="opacity" values="1;0.1;1" dur="7s" begin="0.4s" repeatCount="indefinite"/></rect>
+    <rect x="-60" y="22" width="6" height="6" fill="#ff5a1f"><animate attributeName="opacity" values="1;0.1;1" dur="7s" begin="3.2s" repeatCount="indefinite"/></rect>
+    <rect x="17" y="56" width="6" height="6" fill="#ff5a1f"><animate attributeName="opacity" values="1;0.1;1" dur="7s" begin="5.2s" repeatCount="indefinite"/></rect>
+    <rect x="-3" y="-3" width="6" height="6" fill="#ece7da"/>
+    <text class="mono" x="124" y="108" font-size="9.5" letter-spacing="1.2" fill="#948f82" text-anchor="end" transform="translate(0 0)">SCAN 360</text>
+  </g>
+  <text class="mono" x="952" y="44" font-size="10.5" letter-spacing="1.2" fill="#948f82" text-anchor="end">13.08 N  80.27 E</text>
+</svg>

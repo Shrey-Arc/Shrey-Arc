@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Sentinel-Mesh: a multi-UAV fleet keeping persistent aerial coverage through carrier-drone fleet rotation">
+  <defs>
+    <g id="quad">
+      <path d="M-9 -9L9 9M9 -9L-9 9" stroke="#ece7da" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="-9" cy="-9" r="4.5" fill="#131211" stroke="#ece7da" stroke-width="1.5"/>
+      <circle cx="9" cy="-9" r="4.5" fill="#131211" stroke="#ece7da" stroke-width="1.5"/>
+      <circle cx="-9" cy="9" r="4.5" fill="#131211" stroke="#ece7da" stroke-width="1.5"/>
+      <circle cx="9" cy="9" r="4.5" fill="#131211" stroke="#ece7da" stroke-width="1.5"/>
+      <rect x="-4" y="-4" width="8" height="8" fill="#ff5a1f"/>
+    </g>
+  </defs>
+  <style>
+    .serif{font-family:Georgia,'Times New Roman','DejaVu Serif',serif}
+    .sans{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes pop{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+    .c{animation:pop .6s ease-out both}
+  </style>
+
+  <rect width="1000" height="380" rx="6" fill="#131211"/>
+  <rect x="0.5" y="0.5" width="999" height="379" rx="6" fill="none" stroke="#34322d"/>
+
+  <text class="serif" x="32" y="46" font-size="24" font-weight="700" fill="#ece7da">Sentinel-Mesh</text>
+  <text class="mono" x="186" y="45" font-size="11.5" letter-spacing="1.2" fill="#948f82">PERSISTENT AERIAL COVERAGE</text>
+  <line x1="32" y1="62" x2="968" y2="62" stroke="#34322d"/>
+
+  <!-- radar -->
+  <g transform="translate(270 215)">
+    <g fill="none" stroke="#ece7da">
+      <circle r="50" stroke-opacity="0.16"/>
+      <circle r="100" stroke-opacity="0.16"/>
+      <circle r="146" stroke-opacity="0.3"/>
+      <path d="M-146 0H146M0 -146V146" stroke-opacity="0.12"/>
+    </g>
+    <g>
+      <path d="M0 0L146 0A146 146 0 0 0 126.4 -73Z" fill="#ff5a1f" fill-opacity="0.15"/>
+      <line x1="0" y1="0" x2="146" y2="0" stroke="#ff5a1f" stroke-width="1.5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+    </g>
+
+    <g stroke="#ece7da" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="4 5" fill="none">
+      <line x1="0" y1="0" x2="-85" y2="-70"/>
+      <line x1="0" y1="0" x2="95" y2="-55"/>
+      <line x1="0" y1="0" x2="-100" y2="60"/>
+      <line x1="0" y1="0" x2="70" y2="95"/>
+      <line x1="-85" y1="-70" x2="95" y2="-55"/>
+      <line x1="-100" y1="60" x2="70" y2="95"/>
+      <line x1="-85" y1="-70" x2="-100" y2="60"/>
+      <line x1="95" y1="-55" x2="70" y2="95"/>
+      <animate attributeName="stroke-dashoffset" from="0" to="-18" dur="1.4s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- carrier -->
+    <rect x="-24" y="-13" width="48" height="26" rx="2" fill="#1b1a18" stroke="#ff5a1f" stroke-width="1.8"/>
+    <text class="mono" y="4" text-anchor="middle" font-size="9" letter-spacing="1" font-weight="700" fill="#ece7da">CARRIER</text>
+
+    <!-- fleet -->
+    <use href="#quad" x="-85" y="-70"/>
+    <use href="#quad" x="95" y="-55"/>
+    <use href="#quad" x="-100" y="60"/>
+    <use href="#quad" x="70" y="95"/>
+
+    <!-- SOC bars -->
+    <g class="mono" font-size="8.5" letter-spacing="1" fill="#948f82">
+      <text x="-103" y="-104">SOC</text>
+      <rect x="-103" y="-100" width="36" height="5" fill="#34322d"/>
+      <rect x="-103" y="-100" width="36" height="5" fill="#9aa65a">
+        <animate attributeName="width" values="36;18;6;36" keyTimes="0;0.5;0.8;1" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#9aa65a;#9aa65a;#ff5a1f;#9aa65a" keyTimes="0;0.5;0.8;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="77" y="-85" width="36" height="5" fill="#34322d"/>
+      <rect x="77" y="-85" width="30" height="5" fill="#9aa65a"/>
+      <rect x="-118" y="82" width="36" height="5" fill="#34322d"/>
+      <rect x="-118" y="82" width="26" height="5" fill="#9aa65a"/>
+      <rect x="52" y="117" width="36" height="5" fill="#34322d"/>
+      <rect x="52" y="117" width="33" height="5" fill="#9aa65a"/>
+    </g>
+
+    <!-- relief drone launches to take over -->
+    <g>
+      <use href="#quad"/>
+      <animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.6;0.95;1" calcMode="linear" path="M0,0 L-85,-70"/>
+    </g>
+  </g>
+  <text class="mono" x="270" y="372" text-anchor="middle" font-size="10" letter-spacing="0.8" fill="#6b675d">LOW-SOC DRONE IS RELIEVED, COVERAGE NEVER DROPS</text>
+
+  <!-- right: spec rows -->
+  <g stroke="#34322d">
+    <line x1="530" y1="84" x2="968" y2="84"/>
+    <line x1="530" y1="146" x2="968" y2="146"/>
+    <line x1="530" y1="208" x2="968" y2="208"/>
+    <line x1="530" y1="270" x2="968" y2="270"/>
+    <line x1="530" y1="332" x2="968" y2="332"/>
+  </g>
+  <g class="c" style="animation-delay:.2s">
+    <text class="mono" x="530" y="122" font-size="12" fill="#ff5a1f">01</text>
+    <text class="sans" x="568" y="113" font-size="15" font-weight="700" fill="#ece7da">SOC-constrained CBBA scheduling</text>
+    <text class="mono" x="568" y="133" font-size="10.5" fill="#948f82">battery-aware task allocation across the fleet</text>
+  </g>
+  <g class="c" style="animation-delay:.4s">
+    <text class="mono" x="530" y="184" font-size="12" fill="#ff5a1f">02</text>
+    <text class="sans" x="568" y="175" font-size="15" font-weight="700" fill="#ece7da">ROS 2 Humble, uXRCE-DDS</text>
+    <text class="mono" x="568" y="195" font-size="10.5" fill="#948f82">Pixhawk 6C flight controller, Tarot TL65B44 frame</text>
+  </g>
+  <g class="c" style="animation-delay:.6s">
+    <text class="mono" x="530" y="246" font-size="12" fill="#ff5a1f">03</text>
+    <text class="sans" x="568" y="237" font-size="15" font-weight="700" fill="#ece7da">Energy-adaptive onboard vision</text>
+    <text class="mono" x="568" y="257" font-size="10.5" fill="#948f82">YOLOv8n, TensorRT, Jetson Orin NX</text>
+  </g>
+  <g class="c" style="animation-delay:.8s">
+    <text class="mono" x="530" y="308" font-size="12" fill="#ff5a1f">04</text>
+    <text class="sans" x="568" y="299" font-size="15" font-weight="700" fill="#ece7da">ESP-NOW TDMA mesh</text>
+    <text class="mono" x="568" y="319" font-size="10.5" fill="#948f82">low-latency drone-to-drone links</text>
+  </g>
+  <text class="mono" x="968" y="358" text-anchor="end" font-size="10" letter-spacing="1" fill="#6b675d">ROLE: SOFTWARE &amp; CS LEAD</text>
+</svg>

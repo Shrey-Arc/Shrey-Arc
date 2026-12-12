@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img" aria-label="Timeline from 2024 to now">
+  <style>
+    .serif{font-family:Georgia,'Times New Roman','DejaVu Serif',serif}
+    .sans{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .n{animation:pop .6s ease-out both}
+    .d0{animation-delay:.3s}.d1{animation-delay:.7s}.d2{animation-delay:1.1s}.d3{animation-delay:1.5s}
+    .d4{animation-delay:1.9s}.d5{animation-delay:2.3s}.d6{animation-delay:2.7s}
+    .dt{font-size:11.5px;letter-spacing:1.6px;fill:#ff5a1f}
+    .t{font-weight:700;font-size:15px;fill:#ece7da}
+    .s{font-size:12px;fill:#948f82}
+  </style>
+
+  <rect width="1000" height="370" rx="6" fill="#131211"/>
+  <rect x="0.5" y="0.5" width="999" height="369" rx="6" fill="none" stroke="#34322d"/>
+
+  <text class="serif" x="32" y="46" font-size="24" font-weight="700" fill="#ece7da">Timeline</text>
+  <text class="mono" x="968" y="44" text-anchor="end" font-size="11.5" letter-spacing="1.6" fill="#948f82">2024 &#8594; NOW</text>
+  <line x1="32" y1="62" x2="968" y2="62" stroke="#34322d"/>
+
+  <!-- base line + progress -->
+  <line x1="100" y1="210" x2="900" y2="210" stroke="#ece7da" stroke-opacity="0.28" stroke-width="2"/>
+  <line x1="100" y1="210" x2="900" y2="210" stroke="#ff5a1f" stroke-width="2" stroke-dasharray="800" stroke-dashoffset="800">
+    <animate attributeName="stroke-dashoffset" from="800" to="0" dur="3s" begin="0.2s" fill="freeze"/>
+  </line>
+
+  <!-- 0 above -->
+  <g class="n d0">
+    <line x1="100" y1="210" x2="100" y2="150" stroke="#ece7da" stroke-opacity="0.3"/>
+    <rect x="93" y="203" width="14" height="14" fill="#131211" stroke="#ece7da" stroke-width="2"/>
+    <text class="mono dt" x="100" y="94" text-anchor="middle">2024</text>
+    <text class="sans t" x="100" y="116" text-anchor="middle">Joined SRM IST</text>
+    <text class="sans s" x="100" y="135" text-anchor="middle">B.Tech CSE, Chennai</text>
+  </g>
+  <!-- 1 below -->
+  <g class="n d1">
+    <line x1="233" y1="210" x2="233" y2="270" stroke="#ece7da" stroke-opacity="0.3"/>
+    <rect x="226" y="203" width="14" height="14" fill="#131211" stroke="#ece7da" stroke-width="2"/>
+    <text class="mono dt" x="233" y="294" text-anchor="middle">AUG 2024</text>
+    <text class="sans t" x="233" y="316" text-anchor="middle">Cadet Captain</text>
+    <text class="sans s" x="233" y="335" text-anchor="middle">National Cadet Corps</text>
+  </g>
+  <!-- 2 above -->
+  <g class="n d2">
+    <line x1="367" y1="210" x2="367" y2="150" stroke="#ece7da" stroke-opacity="0.3"/>
+    <rect x="360" y="203" width="14" height="14" fill="#131211" stroke="#ece7da" stroke-width="2"/>
+    <text class="mono dt" x="367" y="94" text-anchor="middle">2025</text>
+    <text class="sans t" x="367" y="116" text-anchor="middle">Heisen Hack winner</text>
+    <text class="sans s" x="367" y="135" text-anchor="middle">DhanRakshak</text>
+  </g>
+  <!-- 3 below -->
+  <g class="n d3">
+    <line x1="500" y1="210" x2="500" y2="270" stroke="#ece7da" stroke-opacity="0.3"/>
+    <rect x="493" y="203" width="14" height="14" fill="#131211" stroke="#ece7da" stroke-width="2"/>
+    <text class="mono dt" x="500" y="294" text-anchor="middle">FEB 2026</text>
+    <text class="sans t" x="500" y="316" text-anchor="middle">Sentinel-Mesh</text>
+    <text class="sans s" x="500" y="335" text-anchor="middle">Software &amp; CS Lead</text>
+  </g>
+  <!-- 4 above -->
+  <g class="n d4">
+    <line x1="633" y1="210" x2="633" y2="150" stroke="#ece7da" stroke-opacity="0.3"/>
+    <rect x="626" y="203" width="14" height="14" fill="#131211" stroke="#ece7da" stroke-width="2"/>
+    <text class="mono dt" x="633" y="94" text-anchor="middle">JUL 2026</text>
+    <text class="sans t" x="633" y="116" text-anchor="middle">Sparkeefy</text>
+    <text class="sans s" x="633" y="135" text-anchor="middle">Backend &amp; AI Tech Lead</text>
+  </g>
+  <!-- 5 below -->
+  <g class="n d5">
+    <line x1="767" y1="210" x2="767" y2="270" stroke="#ece7da" stroke-opacity="0.3"/>
+    <rect x="760" y="203" width="14" height="14" fill="#131211" stroke="#ece7da" stroke-width="2"/>
+    <text class="mono dt" x="767" y="294" text-anchor="middle">OCT 2026</text>
+    <text class="sans t" x="767" y="316" text-anchor="middle">HarvestBridge</text>
+    <text class="sans s" x="767" y="335" text-anchor="middle">Competition submission</text>
+  </g>
+  <!-- 6 above, now -->
+  <g class="n d6">
+    <line x1="900" y1="210" x2="900" y2="150" stroke="#ff5a1f" stroke-opacity="0.7"/>
+    <rect x="893" y="203" width="14" height="14" fill="#ff5a1f"/>
+    <rect x="893" y="203" width="14" height="14" fill="none" stroke="#ff5a1f" stroke-width="1.5">
+      <animate attributeName="x" values="893;879" dur="2.2s" begin="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="203;189" dur="2.2s" begin="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="width" values="14;42" dur="2.2s" begin="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="14;42" dur="2.2s" begin="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2.2s" begin="3.4s" repeatCount="indefinite"/>
+    </rect>
+    <text class="mono dt" x="900" y="94" text-anchor="middle">NOW</text>
+    <text class="sans t" x="900" y="116" text-anchor="middle">Building</text>
+    <text class="sans s" x="900" y="135" text-anchor="middle">VigilEdge, CMF Server</text>
+  </g>
+</svg>
