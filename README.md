@@ -12,28 +12,43 @@
 
 ## About
 
-Computer Science student at SRM Institute of Science and Technology, Chennai (2024 to 2028). I build backend systems, computer-vision pipelines and autonomous robotics, with a habit of putting security and production-readiness first.
+I build backend systems, computer-vision pipelines, autonomous robotics and full-stack products, with security and production-readiness first. Right now that means:
 
+- **AEGIX**, an AI and software engineering company: a construction procurement SaaS plus its studio site
 - **Backend & AI Tech Lead** at Sparkeefy, a relationship intelligence platform
 - **Software & CS Lead** on Sentinel-Mesh, a multi-UAV fleet research project
-- **Cadet Captain** in the National Cadet Corps
-- **Winner, Heisen Hack 2025** with DhanRakshak
-
-## Timeline
-
-<img src="assets/timeline.svg" alt="Timeline: SRM IST 2024, NCC Cadet Captain, Heisen Hack 2025, Sentinel-Mesh, Sparkeefy, HarvestBridge, now building VigilEdge and CMF Server" width="100%">
+- **VigilEdge**, an autonomous edge-AI surveillance system
 
 ## Featured work
 
-**Sentinel-Mesh.** A multi-UAV fleet that keeps persistent aerial coverage by rotating drones through a carrier drone, so a low-battery aircraft is relieved before coverage drops.
+### AEGIX
+
+An AI and software engineering company that I'm building along two tracks. The **platform** is a procurement SaaS for contractors in India, starting with borewell drilling in one district and growing district by district. The **website** is its portfolio and studio site.
+
+What I've done on it:
+
+- Wrote the product requirements and engineering guidelines, including a six-phase roadmap from a contractor CRM to a verified vendor marketplace to AI-assisted procurement
+- Designed the architecture: FastAPI with PostgreSQL/PostGIS, a Next.js and TypeScript monorepo, row-level multi-tenancy, OTP auth, background jobs and WhatsApp notifications
+- Built the studio site with Next.js 15, React 19 and Tailwind 4: a custom component library, a working contact form, sitemap and robots, and a restrained dark design system
+- Write specs so that coding agents like Cursor and Codex can implement them directly
+
+The platform is specified and ready for implementation. The website is built and being polished.
+
+<img src="assets/aegix.svg" alt="AEGIX: a construction procurement platform and a studio website, with their stacks and design principles" width="100%">
+
+### Sentinel-Mesh
+
+A multi-UAV fleet that keeps persistent aerial coverage by rotating drones through a carrier drone, so a low-battery aircraft is relieved before coverage drops.
 
 <img src="assets/sentinel-mesh.svg" alt="Animated Sentinel-Mesh fleet diagram" width="100%">
 
-**VigilEdge.** An autonomous edge-AI surveillance system: detect, track, re-identify across cameras, read identifiers and flag anomalies, all feeding a live operator dashboard.
+### VigilEdge
+
+An autonomous edge-AI surveillance system: detect, track, re-identify across cameras, read identifiers and flag anomalies, all feeding a live operator dashboard.
 
 <img src="assets/vigiledge-pipeline.svg" alt="Animated VigilEdge pipeline diagram" width="100%">
 
-## Projects
+## More projects
 
 <p align="center">
 <img src="assets/cards/sparkeefy-wingman.svg" alt="Sparkeefy Wingman" width="32%">
@@ -49,7 +64,11 @@ Computer Science student at SRM Institute of Science and Technology, Chennai (20
 
 ## Stack
 
-<img src="assets/stack.svg" alt="Tech stack: Python, JavaScript, Node.js, Solidity, FastAPI, TensorFlow, OpenCV, ROS 2, Ethereum, PostgreSQL, Docker and more" width="100%">
+<img src="assets/stack.svg" alt="Tech stack: Python, TypeScript, FastAPI, Next.js, TensorFlow, OpenCV, ROS 2, Ethereum, PostgreSQL, Docker and more" width="100%">
+
+## Timeline
+
+<img src="assets/timeline.svg" alt="Timeline of projects: started B.Tech CSE in 2024, Heisen Hack 2025, Sentinel-Mesh, Sparkeefy, HarvestBridge, now building AEGIX and VigilEdge" width="100%">
 
 ## Activity
 

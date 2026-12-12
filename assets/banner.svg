@@ -43,7 +43,7 @@
       <text x="76" y="198" opacity="0">Computer vision &amp; edge AI
         <animate attributeName="opacity" dur="12s" begin="6s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/>
       </text>
-      <text x="76" y="198" opacity="0">Web3 &amp; security, first
+      <text x="76" y="198" opacity="0">Full-stack, Web3 &amp; security first
         <animate attributeName="opacity" dur="12s" begin="9s" repeatCount="indefinite" keyTimes="0;0.03;0.22;0.25;1" values="0;1;1;0;0"/>
       </text>
     </g>
@@ -53,7 +53,7 @@
     <rect x="48" y="251" width="8" height="8" fill="#9aa65a">
       <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
     </rect>
-    <text class="mono" x="66" y="259" font-size="12" letter-spacing="0.6" fill="#948f82">SRM IST  /  B.TECH CSE  /  CHENNAI  /  CGPA 9.04</text>
+    <text class="mono" x="66" y="259" font-size="12" letter-spacing="0.6" fill="#948f82">SRM IST  /  B.TECH CSE  /  CHENNAI  /  OPEN TO WORK</text>
   </g>
 
   <!-- right: scanning reticle -->

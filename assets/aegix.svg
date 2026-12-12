@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="476" viewBox="0 0 1000 476" role="img" aria-label="AEGIX: a construction procurement SaaS platform and a portfolio website, built by Shrey">
+  <style>
+    .serif{font-family:Georgia,'Times New Roman','DejaVu Serif',serif}
+    .sans{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .p1{animation:up .7s .15s ease-out both}
+    .p2{animation:up .7s .35s ease-out both}
+    .p3{animation:up .7s 1.5s ease-out both}
+    .chip{animation:up .5s ease-out both}
+    .box{animation:up .6s ease-out both}
+  </style>
+
+  <rect width="1000" height="476" rx="6" fill="#131211"/>
+  <rect x="0.5" y="0.5" width="999" height="475" rx="6" fill="none" stroke="#34322d"/>
+
+  <text class="serif" x="32" y="46" font-size="24" font-weight="700" fill="#ece7da">AEGIX<tspan fill="#ff5a1f">.</tspan></text>
+  <text class="mono" x="126" y="45" font-size="11.5" letter-spacing="1.2" fill="#948f82">AI &amp; SOFTWARE ENGINEERING</text>
+  <text class="mono" x="968" y="45" text-anchor="end" font-size="11.5" letter-spacing="1.6" fill="#948f82">TWO TRACKS</text>
+  <line x1="32" y1="62" x2="968" y2="62" stroke="#34322d"/>
+
+  <!-- LEFT: platform -->
+  <g class="p1">
+    <rect x="32.5" y="80.5" width="459" height="319" rx="4" fill="#1b1a18" stroke="#34322d"/>
+    <rect x="32" y="80" width="3" height="0" fill="#ff5a1f"><animate attributeName="height" from="0" to="320" dur="0.9s" begin="0.3s" fill="freeze"/></rect>
+    <text class="mono" x="52" y="110" font-size="11" fill="#ff5a1f">01</text>
+    <text class="mono" x="76" y="110" font-size="10" letter-spacing="1.6" fill="#948f82">PLATFORM / SAAS</text>
+    <text class="sans" x="52" y="140" font-size="18" font-weight="700" fill="#ece7da">Construction procurement platform</text>
+    <text class="mono" x="52" y="160" font-size="10.5" fill="#948f82">for contractors in India, borewell drilling first</text>
+
+    <text class="mono" x="52" y="190" font-size="9.5" letter-spacing="1.6" fill="#ff5a1f">SIX-PHASE ROADMAP</text>
+    <path d="M52 220H472" stroke="#5a574e" stroke-width="1.5"/>
+    <rect x="-3" y="-3" width="6" height="6" fill="#ff5a1f"><animateMotion dur="4.5s" begin="1.4s" repeatCount="indefinite" path="M52,220 H472"/></rect>
+    <g class="box" style="animation-delay:.5s">
+      <rect x="52" y="198" width="124" height="44" rx="3" fill="#1b1a18" stroke="#948f82"/>
+      <text class="sans" x="114" y="224" text-anchor="middle" font-size="12" font-weight="700" fill="#ece7da">Contractor CRM</text>
+    </g>
+    <g class="box" style="animation-delay:.7s">
+      <rect x="196" y="198" width="124" height="44" rx="3" fill="#1b1a18" stroke="#948f82"/>
+      <text class="sans" x="258" y="217" text-anchor="middle" font-size="12" font-weight="700" fill="#ece7da">Verified vendor</text>
+      <text class="sans" x="258" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#ece7da">marketplace</text>
+    </g>
+    <g class="box" style="animation-delay:.9s">
+      <rect x="340" y="198" width="132" height="44" rx="3" fill="#1b1a18" stroke="#ff5a1f" stroke-width="1.6"/>
+      <text class="sans" x="406" y="217" text-anchor="middle" font-size="12" font-weight="700" fill="#ece7da">AI-assisted</text>
+      <text class="sans" x="406" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#ece7da">procurement</text>
+    </g>
+
+    <g class="chip" style="animation-delay:0.90s"><rect x="52" y="268" width="68" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="86.0" y="284" text-anchor="middle" font-size="11.5" fill="#ece7da">FastAPI</text></g>
+    <g class="chip" style="animation-delay:0.95s"><rect x="128" y="268" width="144" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="200.0" y="284" text-anchor="middle" font-size="11.5" fill="#ece7da">PostgreSQL/PostGIS</text></g>
+    <g class="chip" style="animation-delay:1.00s"><rect x="280" y="268" width="103" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="331.5" y="284" text-anchor="middle" font-size="11.5" fill="#ece7da">Celery/Redis</text></g>
+    <g class="chip" style="animation-delay:1.05s"><rect x="391" y="268" width="68" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="425.0" y="284" text-anchor="middle" font-size="11.5" fill="#ece7da">Next.js</text></g>
+    <g class="chip" style="animation-delay:1.20s"><rect x="52" y="298" width="82" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="93.0" y="314" text-anchor="middle" font-size="11.5" fill="#ece7da">Turborepo</text></g>
+    <g class="chip" style="animation-delay:1.25s"><rect x="142" y="298" width="48" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="166.0" y="314" text-anchor="middle" font-size="11.5" fill="#ece7da">pnpm</text></g>
+    <g class="chip" style="animation-delay:1.30s"><rect x="198" y="298" width="75" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="235.5" y="314" text-anchor="middle" font-size="11.5" fill="#ece7da">Razorpay</text></g>
+    <g class="chip" style="animation-delay:1.35s"><rect x="281" y="298" width="89" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="325.5" y="314" text-anchor="middle" font-size="11.5" fill="#ece7da">Claude API</text></g>
+    <line x1="52" y1="346" x2="472" y2="346" stroke="#34322d"/>
+    <text class="mono" x="52" y="368" font-size="10.5" fill="#b9b4a6"><tspan fill="#ff5a1f">&#8250;</tspan>  District-first rollout, starting in Tambaram, Chennai</text>
+    <text class="mono" x="52" y="387" font-size="10.5" fill="#b9b4a6"><tspan fill="#ff5a1f">&#8250;</tspan>  Row-level multi-tenancy, OTP auth, WhatsApp alerts</text>
+  </g>
+
+  <!-- RIGHT: website -->
+  <g class="p2">
+    <rect x="508.5" y="80.5" width="459" height="319" rx="4" fill="#1b1a18" stroke="#34322d"/>
+    <rect x="508" y="80" width="3" height="0" fill="#ff5a1f"><animate attributeName="height" from="0" to="320" dur="0.9s" begin="0.5s" fill="freeze"/></rect>
+    <text class="mono" x="528" y="110" font-size="11" fill="#ff5a1f">02</text>
+    <text class="mono" x="552" y="110" font-size="10" letter-spacing="1.6" fill="#948f82">WEBSITE / PORTFOLIO</text>
+    <text class="sans" x="528" y="140" font-size="18" font-weight="700" fill="#ece7da">Studio and portfolio site</text>
+    <text class="mono" x="528" y="160" font-size="10.5" fill="#948f82">dark, fast and restrained, built to signal premium engineering</text>
+
+    <text class="mono" x="528" y="188" font-size="9.5" letter-spacing="1.6" fill="#ff5a1f">STACK</text>
+    <g class="chip" style="animation-delay:0.90s"><rect x="528" y="196" width="89" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="572.5" y="212" text-anchor="middle" font-size="11.5" fill="#ece7da">Next.js 15</text></g>
+    <g class="chip" style="animation-delay:0.95s"><rect x="625" y="196" width="75" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="662.5" y="212" text-anchor="middle" font-size="11.5" fill="#ece7da">React 19</text></g>
+    <g class="chip" style="animation-delay:1.00s"><rect x="708" y="196" width="89" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="752.5" y="212" text-anchor="middle" font-size="11.5" fill="#ece7da">TypeScript</text></g>
+    <g class="chip" style="animation-delay:1.05s"><rect x="805" y="196" width="117" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="863.5" y="212" text-anchor="middle" font-size="11.5" fill="#ece7da">Tailwind CSS 4</text></g>
+    <g class="chip" style="animation-delay:1.10s"><rect x="528" y="226" width="110" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="583.0" y="242" text-anchor="middle" font-size="11.5" fill="#ece7da">Framer Motion</text></g>
+    <g class="chip" style="animation-delay:1.15s"><rect x="646" y="226" width="82" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="687.0" y="242" text-anchor="middle" font-size="11.5" fill="#ece7da">shadcn/ui</text></g>
+    <g class="chip" style="animation-delay:1.20s"><rect x="736" y="226" width="75" height="24" rx="2" fill="none" stroke="#5a574e"/><text class="mono" x="773.5" y="242" text-anchor="middle" font-size="11.5" fill="#ece7da">Radix UI</text></g>
+    <text class="mono" x="528" y="272" font-size="9.5" letter-spacing="1.6" fill="#ff5a1f">COMPONENT LIBRARY</text>
+    <g class="chip" style="animation-delay:1.30s"><rect x="528" y="282" width="103" height="24" rx="2" fill="none" stroke="#5a574e" stroke-dasharray="4 3"/><text class="mono" x="579.5" y="298" text-anchor="middle" font-size="11.5" fill="#ece7da">CustomCursor</text></g>
+    <g class="chip" style="animation-delay:1.35s"><rect x="639" y="282" width="137" height="24" rx="2" fill="none" stroke="#5a574e" stroke-dasharray="4 3"/><text class="mono" x="707.5" y="298" text-anchor="middle" font-size="11.5" fill="#ece7da">ScrollProgressBar</text></g>
+    <g class="chip" style="animation-delay:1.40s"><rect x="784" y="282" width="96" height="24" rx="2" fill="none" stroke="#5a574e" stroke-dasharray="4 3"/><text class="mono" x="832.0" y="298" text-anchor="middle" font-size="11.5" fill="#ece7da">ClickRipple</text></g>
+    <g class="chip" style="animation-delay:1.45s"><rect x="528" y="312" width="75" height="24" rx="2" fill="none" stroke="#5a574e" stroke-dasharray="4 3"/><text class="mono" x="565.5" y="328" text-anchor="middle" font-size="11.5" fill="#ece7da">H2Reveal</text></g>
+    <g class="chip" style="animation-delay:1.50s"><rect x="611" y="312" width="103" height="24" rx="2" fill="none" stroke="#5a574e" stroke-dasharray="4 3"/><text class="mono" x="662.5" y="328" text-anchor="middle" font-size="11.5" fill="#ece7da">AnimatedCard</text></g>
+    <g class="chip" style="animation-delay:1.55s"><rect x="722" y="312" width="137" height="24" rx="2" fill="none" stroke="#5a574e" stroke-dasharray="4 3"/><text class="mono" x="790.5" y="328" text-anchor="middle" font-size="11.5" fill="#ece7da">useMagneticButton</text></g>
+    <line x1="528" y1="346" x2="948" y2="346" stroke="#34322d"/>
+    <text class="mono" x="528" y="368" font-size="10.5" fill="#b9b4a6"><tspan fill="#ff5a1f">&#8250;</tspan>  Live contact form (Resend), sitemap and robots</text>
+    <text class="mono" x="528" y="387" font-size="10.5" fill="#b9b4a6"><tspan fill="#ff5a1f">&#8250;</tspan>  Centralised content and motion tokens, no bounce</text>
+  </g>
+
+  <!-- principles strip -->
+  <g class="p3">
+    <line x1="32" y1="422" x2="968" y2="422" stroke="#34322d"/>
+    <rect x="32" y="444" width="8" height="8" fill="#ff5a1f"/>
+    <text class="mono" x="52" y="452" font-size="10.5" letter-spacing="1" fill="#b9b4a6">MONOREPO FIRST, MICROSERVICES LATER</text>
+    <rect x="360" y="444" width="8" height="8" fill="#ff5a1f"/>
+    <text class="mono" x="380" y="452" font-size="10.5" letter-spacing="1" fill="#b9b4a6">DISTRICT-FIRST EXPANSION</text>
+    <rect x="660" y="444" width="8" height="8" fill="#ff5a1f"/>
+    <text class="mono" x="680" y="452" font-size="10.5" letter-spacing="1" fill="#b9b4a6">PREMIUM ENGINEERING, NOT MARKETING</text>
+  </g>
+</svg>
