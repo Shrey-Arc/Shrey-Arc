@@ -61,9 +61,9 @@ Computer Science student at SRM Institute of Science and Technology, Chennai (20
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shrey-Arc&bg_color=131211&color=ece7da&line=ff5a1f&point=ece7da&area=true&area_color=ff5a1f&title_color=ece7da&hide_border=true&hide_title=true" alt="Contribution graph" width="100%">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shrey-Arc/shrey-arc/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shrey-Arc/shrey-arc/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Shrey-Arc/shrey-arc/output/github-snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shrey-Arc/Shrey-Arc/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shrey-Arc/Shrey-Arc/output/github-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Shrey-Arc/Shrey-Arc/output/github-snake-dark.svg" width="100%">
 </picture>
 
 </div>
